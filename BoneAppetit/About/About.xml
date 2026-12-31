@@ -3,6 +3,7 @@
   <name>Bone Appétit</name>
   <author>Sander Bollen</author>
   <packageId>sndrtj.boneappetit</packageId>
+  <url>https://github.com/sndrtj/BoneAppetit/t</url>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
