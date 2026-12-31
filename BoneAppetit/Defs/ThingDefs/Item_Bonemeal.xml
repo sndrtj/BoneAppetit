@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Bonemeal: ground-up bones. Made from rotting corpses/skeletons, spread on fields as mulch. -->
+  <ThingDef ParentName="ResourceBase">
+    <defName>Bonemeal</defName>
+    <label>bonemeal</label>
+    <description>A coarse powder of ground-up bones. Rich in phosphorus, calcium, and unresolved grief. Spread it on soil as bonemeal mulch and crops will grow faster.</description>
+    <graphicData>
+      <texPath>Things/Item/Bonemeal</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.9</drawSize>
+    </graphicData>
+    <researchPrerequisites>
+      <li>ResearchBonemeal</li>
+    </researchPrerequisites>
+    <techLevel>Neolithic</techLevel>
+    <statBases>
+      <MarketValue>3</MarketValue>
+      <Mass>0.15</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <soundInteract>Standard_Drop</soundInteract>
+    <soundDrop>Standard_Drop</soundDrop>
+  </ThingDef>
+
+</Defs>

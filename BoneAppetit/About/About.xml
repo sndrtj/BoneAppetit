@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Bone Appétit</name>
+  <author>Sander Bollen</author>
+  <packageId>sndrtj.boneappetit</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Render bonemeal from skeletons to make plants grow faster.
+
+Got a map full of skeletons and no crematorium? Grind the dearly departed into bonemeal at a crafting spot or butcher spot, then spread it on your fields as mulch.
+
+Contains the following:
+- New item: bonemeal, rendered from rotting corpses and desiccated skeletons.
+- New building: bonemeal mulch, spread on soil to boost its fertility (1x1). To keep the mod simple, this uses the same mechanism the hydroponics basin uses.
+</description>
+</ModMetaData>

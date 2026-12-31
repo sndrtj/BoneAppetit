@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <ResearchProjectDef>
+        <defName>ResearchBonemeal</defName>
+        <label>Bonemeal</label>
+        <description>Discover how to grind the recently deceased into something useful. Render skeletons into bonemeal and spread it as mulch to make plants grow faster.</description>
+        <baseCost>500</baseCost>
+        <techLevel>Neolithic</techLevel>
+        <tags>
+            <li>TribalStart</li>
+        </tags>
+        <researchViewX>0</researchViewX>
+        <researchViewY>6.3</researchViewY>
+    </ResearchProjectDef>
+</Defs>

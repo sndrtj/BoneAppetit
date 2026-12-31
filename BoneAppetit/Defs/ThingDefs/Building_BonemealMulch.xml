@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Bonemeal mulch: a 1x1 ground patch you build on soil cells (costs bonemeal).
+    Like the vanilla hydroponics basin, a building with <fertility> set OVERRIDES
+    the fertility of the cell it stands on.
+  -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>BonemealMulch</defName>
+    <label>bonemeal mulch</label>
+    <description>A patch of soil with bonemeal mulch as fertilizer. Crops planted here grow faster, because the ground has been... enriched. Better not to ask too many questions. \n\n Sets fertility to 1.5. Note this does not mean 150% growth rates, this depends on plant fertility sensitivity.</description>
+    <thingClass>Building_PlantGrower</thingClass>
+    <graphicData>
+      <texPath>Things/Building/BonemealMulch</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <researchPrerequisites>
+      <li>ResearchBonemeal</li>
+    </researchPrerequisites>
+    <altitudeLayer>LowPlant</altitudeLayer>
+    <passability>Standable</passability>
+    <fillPercent>0.15</fillPercent>
+    <canOverlapZones>true</canOverlapZones>
+    <size>(1,1)</size>
+    <fertility>1.5</fertility>
+    <statBases>
+      <WorkToBuild>200</WorkToBuild>
+      <MaxHitPoints>60</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <Beauty>-2</Beauty>
+    </statBases>
+    <costList>
+      <Bonemeal>20</Bonemeal>
+    </costList>
+    <constructEffect>ConstructDirt</constructEffect>
+    <designationCategory>Production</designationCategory>
+    <uiOrder>2100</uiOrder>
+    <building>
+      <sowTag>Ground</sowTag>
+      <defaultPlantToGrow>Plant_Potato</defaultPlantToGrow>
+      <isEdifice>true</isEdifice>
+      <canPlaceOverImpassablePlant>false</canPlaceOverImpassablePlant>
+    </building>
+  </ThingDef>
+
+</Defs>
